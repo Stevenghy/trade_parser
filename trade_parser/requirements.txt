@@ -1,0 +1,4 @@
+pandas
+blpapi
+python-dotenv
+sqlite3

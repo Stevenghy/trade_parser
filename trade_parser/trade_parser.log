@@ -1,0 +1,27 @@
+2026-03-26 13:58:17,253 - database - INFO - Database initialized at C:\Users\steve.ng\trade_parser\trade_data.db
+2026-03-26 14:18:44,320 - database - INFO - Database initialized at C:\Users\steve.ng\trade_parser\trade_data.db
+2026-03-26 14:20:40,973 - database - INFO - Database initialized at C:\Users\steve.ng\trade_parser\trade_data.db
+2026-03-26 14:20:40,991 - bloomberg_lookup - INFO - Loaded reference data with 7 entries
+2026-03-26 14:20:41,017 - bloomberg_lookup - INFO - Bloomberg session started
+2026-03-26 14:20:41,017 - __main__ - INFO - Found 1 CSV files to process
+2026-03-26 14:20:41,018 - parser - INFO - Processing scan: C:\Users\steve.ng\trade_parser\raw_scans\latest_scan.csv
+2026-03-26 14:20:41,026 - bloomberg_lookup - WARNING - No Bloomberg ticker mapping for prefix: nan
+2026-03-26 14:20:41,026 - bloomberg_lookup - WARNING - No Bloomberg ticker mapping for prefix: nan
+2026-03-26 14:20:41,027 - bloomberg_lookup - WARNING - No Bloomberg ticker mapping for prefix: nan
+2026-03-26 14:20:41,027 - bloomberg_lookup - WARNING - No Bloomberg ticker mapping for prefix: nan
+2026-03-26 14:20:41,027 - bloomberg_lookup - WARNING - No Bloomberg ticker mapping for prefix: nan
+2026-03-26 14:20:41,027 - bloomberg_lookup - WARNING - No Bloomberg ticker mapping for prefix: nan
+2026-03-26 14:20:41,028 - bloomberg_lookup - WARNING - No Bloomberg ticker mapping for prefix: nan
+2026-03-26 14:20:41,117 - parser - INFO - Processed 7 rows, inserted 7 new, detected 0 roll pairs
+2026-03-26 14:20:41,118 - __main__ - INFO - Archived to C:\Users\steve.ng\trade_parser\archived_scans\latest_scan_20260326_142041.csv
+2026-03-26 14:20:41,118 - __main__ - INFO - Results: {'processed': 7, 'inserted': 7, 'rolls_detected': 0}
+2026-03-26 14:32:19,756 - database - INFO - Database initialized at C:\Users\steve.ng\trade_parser\trade_data.db
+2026-03-26 14:32:19,766 - bloomberg_lookup - INFO - Loaded reference data with 19 entries
+2026-03-26 14:32:19,802 - bloomberg_lookup - INFO - Bloomberg session started
+2026-03-26 14:32:19,803 - __main__ - INFO - Found 1 CSV files to process
+2026-03-26 14:32:19,803 - parser - INFO - Processing scan: C:\Users\steve.ng\trade_parser\raw_scans\latest_scan.csv
+2026-03-26 14:32:19,809 - bloomberg_lookup - WARNING - No Bloomberg ticker mapping for prefix: MUR
+2026-03-26 14:32:19,810 - bloomberg_lookup - WARNING - No Bloomberg ticker mapping for prefix: ZVO
+2026-03-26 14:32:19,811 - bloomberg_lookup - ERROR - Bloomberg lookup failed for ZTOM6 Index: Null service handle (0x00020002)
+2026-03-26 14:32:19,811 - __main__ - ERROR - Failed to process C:\Users\steve.ng\trade_parser\raw_scans\latest_scan.csv: 'prefix'
+2026-03-26 14:32:19,813 - __main__ - ERROR - Moved to C:\Users\steve.ng\trade_parser\archived_scans\errors\latest_scan.csv
